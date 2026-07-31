@@ -1,0 +1,6 @@
+{
+  "name": "Kitchen Numbers Adventure",
+  "description": "Interactive English learning game for SENA Cooking Technical Program covering Cardinal and Ordinal Numbers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
